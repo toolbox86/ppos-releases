@@ -4,14 +4,26 @@
 **Bán hàng không cần internet.** PPOS chạy ngay trên máy tính của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v2.51-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v2.52-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
 
 
 - **Tải bản cài đặt mới nhất:** vào mục **[Releases](https://github.com/toolbox86/ppos-releases/releases)** của kho này và tải file `PPOS.exe`.
-- **Trang giới thiệu & bảng giá:** [ppos-landing.vercel.app](https://ppos-landing.vercel.app)
+- **Trang giới thiệu & bảng giá:** [pposoffline.com](https://pposoffline.com)
+
+
+## 🆕 Có gì mới trong bản v2.52
+
+
+- **Xuất hóa đơn điện tử ngay trong PPOS (gói Pro trở lên)** — kết nối SePay một lần trong mục Cài đặt, bán xong hóa đơn tự xuất. Xem, tải PDF/XML, in lại, lập hóa đơn thay thế và điều chỉnh ngay tại **Đơn hàng → Hóa đơn điện tử**. Có cả mẫu hóa đơn bán hàng và mẫu GTGT; mất mạng lúc bán thì hóa đơn xếp hàng ở máy quầy, có mạng là tự xuất.
+- **Mã PIN tùy chọn 4 hoặc 6 số** — khi đặt PIN, quán tự chọn độ dài; màn hình đăng nhập tự hiện đúng số ô đã đặt. Tài khoản cũ phần mềm tự nhận diện như trước.
+- **Bấm nút X nay hỏi rõ ràng** — chọn **Thu nhỏ xuống khay** (phần mềm chạy ngầm để điện thoại vẫn bán chung kho) hoặc **Tắt hẳn**. Mở lại PPOS trong lúc đang chạy ngầm, phần mềm tự đưa cửa sổ đang chạy lên — không còn cảnh "tắt rồi mà vẫn chạy" không ai biết.
+- **Quên mã PIN có hỗ trợ đặt lại từ xa** — liên hệ hỗ trợ để nhận mã PIN tạm ngay trên màn hình khóa, đăng nhập rồi tự đặt PIN mới.
+- **Cách lên 2.52:** bản này cần **tải file cài đặt `PPOS.exe` mới** và chạy đè lên bản cũ (thay đổi nằm cả ở phần vỏ phần mềm). **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
+
+Xem chi tiết: [Release v2.52](https://github.com/toolbox86/ppos-releases/releases/tag/v2.52)
 
 
 ## 🆕 Có gì mới trong bản v2.51
@@ -27,6 +39,33 @@
 Xem chi tiết: [Release v2.51](https://github.com/toolbox86/ppos-releases/releases/tag/v2.51)
 
 
+## 🆕 Có gì mới trong bản v2.50
+
+
+- **Thông báo doanh thu 01/TKN-CNKD dựng lại sát mẫu giấy chính thức** (Thông tư 89/2026/TT-BTC) — đủ 7 phần của mẫu, bảng bù trừ và khối ký đúng như bản giấy nộp cơ quan thuế.
+- **Gập gọn hai danh sách dài** — "Lịch sử cập nhật" và "Nhật ký hoạt động" của nhân viên chỉ hiện 3 dòng mới nhất, bấm **Xem thêm** mới mở ra — màn hình gọn hẳn.
+- **Sao lưu tự động giữ đúng số bản đã đặt** và thêm nút **Mở thư mục chứa bản sao lưu** ngay trong phần mềm.
+
+Xem chi tiết: [Release v2.50](https://github.com/toolbox86/ppos-releases/releases/tag/v2.50)
+
+
+## 🆕 Có gì mới trong bản v2.49
+
+
+- **Thông báo doanh thu năm đúng mẫu mới** — biểu mẫu 01/TKN-CNKD theo Thông tư 89/2026/TT-BTC: hộ có doanh thu năm từ 1 tỷ đồng trở xuống chỉ thông báo doanh thu theo đúng quy định, xem trước / Excel / PDF cùng một mẫu chuẩn.
+
+Xem chi tiết: [Release v2.49](https://github.com/toolbox86/ppos-releases/releases/tag/v2.49)
+
+
+## 🆕 Có gì mới trong bản v2.48
+
+
+- **Tìm kiếm thông minh như KiotViet** — gõ tách từng từ, không dấu, không cần đúng thứ tự vẫn tìm ra hàng và khách (ví dụ "smarta vani 110" ra ngay "Sữa Smarta Grow Vani 110ml"). Áp dụng ở mọi ô tìm trong phần mềm.
+- **Gộp dữ liệu chờ đồng bộ chỉ 1 chạm** — quản lý xử lý ngay trên máy đang cầm: Cài đặt → Sao lưu dữ liệu → **Gộp ngay vào sổ**, khỏi chuyển file qua máy khác.
+
+Xem chi tiết: [Release v2.48](https://github.com/toolbox86/ppos-releases/releases/tag/v2.48)
+
+
 ## 🆕 Có gì mới trong bản v2.47
 
 
@@ -36,6 +75,15 @@ Xem chi tiết: [Release v2.51](https://github.com/toolbox86/ppos-releases/relea
 - **Cách lên 2.47:** máy đang dùng bản 2.26 trở lên sẽ thấy thông báo có phiên bản mới **ngay trong phần mềm** — bấm **Cập nhật ngay** là xong, không phải tải lại file cài đặt. Khách mới tải file `PPOS.exe` của bản này. **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
 
 Xem chi tiết: [Release v2.47](https://github.com/toolbox86/ppos-releases/releases/tag/v2.47)
+
+
+## 🆕 Có gì mới trong bản v2.46
+
+
+- **Đồng bộ điện thoại hết kẹt vì lệch sổ nhật ký** — máy quầy tự hòa sổ nhật ký khi lệch với điện thoại, đơn bán không còn kẹt lại không lên được quầy.
+- **Đơn chưa kịp đồng bộ được giữ an toàn** — khi điện thoại nạp lại dữ liệu từ máy quầy, đơn chưa gửi được cất vào bản lưu dự phòng để gộp lại sau, thay vì biến mất.
+
+Xem chi tiết: [Release v2.46](https://github.com/toolbox86/ppos-releases/releases/tag/v2.46)
 
 
 ## 🆕 Có gì mới trong bản v2.45
@@ -88,6 +136,34 @@ Xem chi tiết: [Release v2.42](https://github.com/toolbox86/ppos-releases/relea
 - **Cài mới là đăng ký tài khoản PPOS ngay trong phần mềm** — khách mới mở PPOS lần đầu sẽ đăng ký tài khoản miễn phí (khoảng 1 phút, cần internet cho bước này), đăng nhập lại rồi đặt mã PIN mới vào bán hàng. Tài khoản giúp quán nhận mã nâng cấp đúng máy, được hỗ trợ tận nơi và chuyển máy dễ dàng về sau. **Quán đang dùng PPOS rồi cập nhật lên vẫn vào thẳng bằng mã PIN như cũ — không phải đăng ký lại**, dữ liệu giữ nguyên.
 - **Cách lên 2.41:** máy đang dùng bản 2.26 trở lên sẽ thấy thông báo có phiên bản mới **ngay trong phần mềm** — bấm **Cập nhật ngay** là xong, không phải tải lại file cài đặt. Khách mới tải file `PPOS.exe` của bản này. **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
 
+
+## 📚 Tính năng theo từng bản cập nhật
+
+Mỗi bản cập nhật của PPOS đều được ghi lại tại đây — bấm vào từng bản để xem đúng những tính năng và thay đổi của bản đó:
+
+- **v2.52** — Hóa đơn điện tử (GTGT) qua SePay, mã PIN 4/6 số, hộp thoại khi bấm X, đặt lại PIN từ xa · [Ghi chú chi tiết](RELEASE-NOTES-v2.52.md)
+- **v2.51** — Vá bảo mật theo vòng kiểm thử độc lập (Đợt 160 + 161) · [Ghi chú chi tiết](RELEASE-NOTES-v2.51.md)
+- **v2.50** — Gọn hai danh sách dài, TKN-CNKD sát mẫu giấy, sao lưu tự động giữ đúng số, nút mở thư mục sao lưu · [Ghi chú chi tiết](RELEASE-NOTES-v2.50.md)
+- **v2.49** — Thông báo doanh thu 01/TKN-CNKD đúng mẫu mới Thông tư 89/2026/TT-BTC · [Ghi chú chi tiết](RELEASE-NOTES-v2.49.md)
+- **v2.48** — Tìm kiếm thông minh kiểu KiotViet + gộp dữ liệu chờ đồng bộ 1 chạm · [Ghi chú chi tiết](RELEASE-NOTES-v2.48.md)
+- **v2.47** — Bán trên điện thoại khi mất liên lạc + máy quầy tự gộp đơn vào sổ chung · [Ghi chú chi tiết](RELEASE-NOTES-v2.47.md)
+- **v2.46** — Đồng bộ điện thoại không còn kẹt vì lệch sổ nhật ký + giữ an toàn đơn chưa đồng bộ · [Ghi chú chi tiết](RELEASE-NOTES-v2.46.md)
+- **v2.45** — Nhãn ghi nợ đúng + nút Bán nợ + đồng bộ điện thoại chắc chắn hơn · [Ghi chú chi tiết](RELEASE-NOTES-v2.45.md)
+- **v2.44** — Số hóa đơn nối tiếp dãy cũ + danh sách hóa đơn mới nhất lên đầu · [Ghi chú chi tiết](RELEASE-NOTES-v2.44.md)
+- **v2.43** — Thuế & Kế toán hoàn thiện: tờ khai và sổ sách đúng mẫu nhà nước, thêm xuất PDF · [Ghi chú chi tiết](RELEASE-NOTES-v2.43.md)
+- **v2.42** — Thuế & Kế toán: tự lập sổ sách và tờ khai thuế · [Ghi chú chi tiết](RELEASE-NOTES-v2.42.md)
+- **v2.41** — Cài mới phải đăng ký tài khoản PPOS trước khi vào bán hàng · [Ghi chú chi tiết](RELEASE-NOTES-v2.41.md)
+- **v2.40** — Bán hàng trên điện thoại: thẻ hàng trong đơn sắp lại theo cột Đơn vị tính · [Ghi chú chi tiết](RELEASE-NOTES-v2.40.md)
+- **v2.39** — Chọn đơn vị ngay trên dòng đơn bán, nhập Excel KiotViet chuẩn hơn, phiếu nhập thẳng hàng · [Ghi chú chi tiết](RELEASE-NOTES-v2.39.md)
+- **v2.38** — Số lượng và đơn vị cùng một hàng ở phiếu nhập, cột phải phiếu nhập & phiếu trả liền một khối · [Ghi chú chi tiết](RELEASE-NOTES-v2.38.md)
+- **v2.37** — Vá lỗi kiểm kho đã chốt, mở Kiểm kho & Phiếu nhập trên điện thoại cho tài khoản Chủ, đồng bộ ô tìm hàng · [Ghi chú chi tiết](RELEASE-NOTES-v2.37.md)
+- **v2.36** — Kiểm kho theo kiểu phiếu và phiếu nhập hàng có lưu tạm · [Ghi chú chi tiết](RELEASE-NOTES-v2.36.md)
+- **v2.35** — Ba màn tạo phiếu đổi bố cục giống màn Bán hàng · [Ghi chú chi tiết](RELEASE-NOTES-v2.35.md)
+- **v2.34** — Vá kỹ tab Hàng hóa sau vòng kiểm thử chuyên sâu · [Ghi chú chi tiết](RELEASE-NOTES-v2.34.md)
+- **v2.33** — Ghi nợ cho mọi gói, khép vòng kiểm thử tổng thể · [Ghi chú chi tiết](RELEASE-NOTES-v2.33.md)
+- **v2.32** — Sao lưu an toàn tuyệt đối, khôi phục chặt chẽ · [Ghi chú chi tiết](RELEASE-NOTES-v2.32.md)
+- **v2.25** — Tự cập nhật qua mạng, cấu hình lần đầu, trả hàng nhà cung cấp · [Ghi chú chi tiết](RELEASE-NOTES-v2.25.md)
+- **v2.24** — PPOS v2.24 · [Ghi chú chi tiết](RELEASE-NOTES-v2.24.md)
 
 ## Vì sao chủ quán chọn PPOS?
 
