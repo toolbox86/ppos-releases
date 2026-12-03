@@ -4,7 +4,7 @@
 **Bán hàng không cần internet.** PPOS chạy ngay trên máy tính của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v2.52-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v2.53-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
@@ -12,6 +12,16 @@
 
 - **Tải bản cài đặt mới nhất:** vào mục **[Releases](https://github.com/toolbox86/ppos-releases/releases)** của kho này và tải file `PPOS.exe`.
 - **Trang giới thiệu & bảng giá:** [pposoffline.com](https://pposoffline.com)
+
+
+## 🆕 Có gì mới trong bản v2.53
+
+
+- **Mục Hóa đơn điện tử thành trang riêng trong Cài đặt** — nằm ngay dưới mục Bản quyền & Cập nhật, mở ra là thấy chỗ dán mã kết nối SePay, không phải kéo xuống cuối trang như trước.
+- **Hộp thoại đóng phần mềm vẽ theo giao diện PPOS** — bấm nút X, phần mềm hỏi rõ **Tắt hẳn** hay **Thu nhỏ xuống khay** ngay trong cửa sổ PPOS; chọn thu nhỏ thì có thêm hướng dẫn cách mở lại từ khay hệ thống. Mở lại PPOS khi đang chạy ngầm, cửa sổ đang chạy tự bật lên kèm thông báo nhỏ cho biết.
+- **Cách lên 2.53:** bản này cần **tải file cài đặt `PPOS.exe` mới** và chạy đè lên bản cũ (thay đổi nằm cả ở phần vỏ phần mềm). **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
+
+Xem chi tiết: [Release v2.53](https://github.com/toolbox86/ppos-releases/releases/tag/v2.53)
 
 
 ## 🆕 Có gì mới trong bản v2.52
@@ -141,6 +151,7 @@ Xem chi tiết: [Release v2.42](https://github.com/toolbox86/ppos-releases/relea
 
 Mỗi bản cập nhật của PPOS đều được ghi lại tại đây — bấm vào từng bản để xem đúng những tính năng và thay đổi của bản đó:
 
+- **v2.53** — Tab Hóa đơn điện tử riêng trong Cài đặt, hộp thoại đóng phần mềm theo giao diện PPOS · [Ghi chú chi tiết](RELEASE-NOTES-v2.53.md)
 - **v2.52** — Hóa đơn điện tử (GTGT) qua SePay, mã PIN 4/6 số, hộp thoại khi bấm X, đặt lại PIN từ xa · [Ghi chú chi tiết](RELEASE-NOTES-v2.52.md)
 - **v2.51** — Vá bảo mật theo vòng kiểm thử độc lập (Đợt 160 + 161) · [Ghi chú chi tiết](RELEASE-NOTES-v2.51.md)
 - **v2.50** — Gọn hai danh sách dài, TKN-CNKD sát mẫu giấy, sao lưu tự động giữ đúng số, nút mở thư mục sao lưu · [Ghi chú chi tiết](RELEASE-NOTES-v2.50.md)
