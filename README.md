@@ -4,7 +4,7 @@
 **Bán hàng không cần internet.** PPOS chạy ngay trên máy tính của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v2.53-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v2.54-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
@@ -130,6 +130,7 @@ Cả ba gói đều **không giới hạn số hóa đơn**, hỗ trợ kỹ thu
 
 Mỗi bản cập nhật của PPOS đều được ghi lại tại đây — bấm vào từng bản để xem đúng những tính năng và thay đổi của bản đó:
 
+- **v2.54** — Đồng ý bảo vệ dữ liệu cá nhân khi đăng ký tài khoản theo Luật Bảo vệ dữ liệu cá nhân mới · [Ghi chú chi tiết](RELEASE-NOTES-v2.54.md)
 - **v2.53** — Tab Hóa đơn điện tử riêng trong Cài đặt, hộp thoại đóng phần mềm theo giao diện PPOS · [Ghi chú chi tiết](RELEASE-NOTES-v2.53.md)
 - **v2.52** — Hóa đơn điện tử (GTGT) qua SePay, mã PIN 4/6 số, hộp thoại khi bấm X, đặt lại PIN từ xa · [Ghi chú chi tiết](RELEASE-NOTES-v2.52.md)
 - **v2.51** — Vá bảo mật theo vòng kiểm thử độc lập (Đợt 160 + 161) · [Ghi chú chi tiết](RELEASE-NOTES-v2.51.md)
